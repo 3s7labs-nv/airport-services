@@ -37,6 +37,7 @@ if os.getenv('EXTERNAL_HOSTS'):
 # Application definition
 INSTALLED_APPS = [
     # Django apps
+    'apps.web',
     # Django default apps
     'django.contrib.admin',
     'django.contrib.auth',

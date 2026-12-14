@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dr. VIP Tours and Airport Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#" aria-label="Dr. VIP Tours and Airport Service">
+      <!-- Para usar tu logo: reemplaza el span por <img src="img/logo.png" width="56" height="56" alt=""> -->
+      <span class="roundel" aria-hidden="true">DR<br>VIP</span>
+      <span><b>Dr. VIP Tours and<br>Airport Service</b><small>Viajes rápidos, seguros y económicos</small></span>
+    </a>
+    <a class="call" href="tel:+5978534137"><span>Llamar </span>+597 8534137</a>
+  </header>
+
+  <main class="hero">
+    <section>
+      <h1>Aterriza.<br>Tu chofer <span>ya está allí.</span></h1>
+      <p class="lead">Traslados desde y hacia el aeropuerto Johan Adolf Pengel (PBM). Elige el día, cuántos viajan y el carro. Te confirmamos por WhatsApp.</p>
+      <ul class="tags">
+        <li>Traslado al aeropuerto</li>
+        <li>Viajes corporativos</li>
+        <li>Transporte para eventos</li>
+      </ul>
+      <p class="note">Los modelos y las capacidades de esta página son orientativos. El precio y la hora exacta se confirman al responder tu mensaje.</p>
+    </section>
+
+    <section class="ticket" aria-label="Reserva">
+      <div class="ticket-top"><strong>Reserva tu recogida</strong><span>PBM</span></div>
+      <form id="f" onsubmit="return false">
+        <fieldset>
+          <label class="t" for="date">¿Qué día llegas?</label>
+          <input type="date" id="date" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>¿Cuántas personas viajan?</legend>
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="Quitar una persona">−</button>
+            <output id="pax" aria-live="polite">2</output>
+            <button type="button" id="plus" aria-label="Añadir una persona">+</button>
+            <small id="paxnote"></small>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Elige tu carro</legend>
+          <div class="cars">
+            <div class="car">
+              <input type="radio" name="car" id="c1" value="Sedán Chrysler 300" data-max="3" checked>
+              <label for="c1">
+                <img src="img/sedan.jpg" alt="Chrysler 300 negro" loading="lazy">
+                <span class="info"><b>Sedán</b><small>Chrysler 300 · hasta 3</small></span>
+              </label>
+            </div>
+            <div class="car">
+              <input type="radio" name="car" id="c2" value="SUV" data-max="6">
+              <label for="c2">
+                <img src="img/suv.jpg" alt="SUV negra" loading="lazy">
+                <span class="info"><b>SUV</b><small>Familias y equipaje · hasta 6</small></span>
+              </label>
+            </div>
+            <div class="car">
+              <input type="radio" name="car" id="c3" value="Camioneta Ford F-150" data-max="4">
+              <label for="c3">
+                <img src="img/camioneta.jpg" alt="Ford F-150 negra" loading="lazy">
+                <span class="info"><b>Camioneta</b><small>Ford F-150 · hasta 4</small></span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset style="margin-bottom:0">
+          <label class="t" for="dest">Hotel o dirección de destino <span style="color:var(--muted);font-weight:400">(opcional)</span></label>
+          <input type="text" id="dest" placeholder="Ej. Hotel en el centro de Paramaribo" autocomplete="off">
+        </fieldset>
+      </form>
+
+      <div class="stub">
+        <dl class="sum">
+          <div><dt>Día</dt><dd id="sDate">Elige un día</dd></div>
+          <div><dt>Personas</dt><dd id="sPax">2</dd></div>
+          <div><dt>Carro</dt><dd id="sCar">Sedán</dd></div>
+          <div class="wide" id="sDestRow" hidden><dt>Destino</dt><dd id="sDest"></dd></div>
+        </dl>
+        <a class="cta" id="go" href="#" target="_blank" rel="noopener" aria-disabled="true">Reservar por WhatsApp</a>
+        <p class="hint" id="hint">Elige el día para continuar.</p>
+      </div>
+    </section>
+  </main>
+  <section class="section" id="flota">
+  <h2>Nuestra flota</h2>
+  <p class="sub">Tres carros para cada tipo de viaje. Elige el que mejor se ajuste a tu grupo y a tu equipaje.</p>
+  <div class="fleet">
+
+    <article class="vcard">
+      <img src="./img/sedan.webp" alt="Chrysler 300 negro" loading="lazy">
+      <div class="vbody">
+        <h3>Sedán Chrysler 300</h3>
+        <p>Elegante y cómodo para viajes de negocios o de pareja.</p>
+        <ul class="specs">
+          <li>Personas<b>hasta 3</b></li>
+          <li>Maletas<b>2 grandes</b></li>
+        </ul>
+        <ul class="feat"><li>Aire acondicionado</li><li>Chofer incluido</li><li>Ideal para viajes corporativos</li></ul>
+        <button type="button" class="pick" data-car="c1">Reservar este carro</button>
+      </div>
+    </article>
+
+    <article class="vcard">
+      <img src="./img/Jeep.jpg" alt="SUV negra" loading="lazy">
+      <div class="vbody">
+        <h3>SUV</h3>
+        <p>Espacio de sobra para familias y grupos con mucho equipaje.</p>
+        <ul class="specs">
+          <li>Personas<b>hasta 6</b></li>
+          <li>Maletas<b>4 grandes</b></li>
+        </ul>
+        <ul class="feat"><li>Aire acondicionado</li><li>Chofer incluido</li><li>Ideal para familias y eventos</li></ul>
+        <button type="button" class="pick" data-car="c2">Reservar este carro</button>
+      </div>
+    </article>
+
+    <article class="vcard">
+      <img src="./img/ford.jpg" alt="Ford F-150 negra" loading="lazy">
+      <div class="vbody">
+        <h3>Camioneta Ford F-150</h3>
+        <p>Potente y espaciosa, perfecta para carga extra o terreno difícil.</p>
+        <ul class="specs">
+          <li>Personas<b>hasta 4</b></li>
+          <li>Carga<b>caja abierta</b></li>
+        </ul>
+        <ul class="feat"><li>Aire acondicionado</li><li>Chofer incluido</li><li>Ideal para equipaje grande</li></ul>
+        <button type="button" class="pick" data-car="c3">Reservar este carro</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="section" id="galeria">
+  <h2>Galería</h2>
+  <p class="sub">Toca una foto para verla en grande.</p>
+  <div class="gallery">
+    <button type="button"><img src="./img/taxi1.jpeg" alt="Los tres carros de Dr. VIP juntos" loading="lazy"></button>
+    <button type="button"><img src="./img/taxi2.jpeg" alt="Chrysler 300 por fuera" loading="lazy"></button>
+    <button type="button"><img src="./img/txi3.jpeg" alt="Interior del sedán" loading="lazy"></button>
+    <button type="button"><img src="./img/taxi4.jpeg" alt="SUV lista para la recogida" loading="lazy"></button>
+    <button type="button"><img src="./img/Taxi-mascotas-desde-el-Aeropuerto-de-Valencia-1080x675.webp" alt="Ford F-150 por fuera" loading="lazy"></button>
+    <button type="button"><img src="./img/taxi1.jpeg" alt="Recogida en el aeropuerto" loading="lazy"></button>
+  </div>
+</section>
+
+<dialog id="lb" aria-label="Foto ampliada">
+  <figure>
+    <button type="button" class="close" id="lbClose" aria-label="Cerrar">×</button>
+    <button type="button" class="nav prev" id="lbPrev" aria-label="Foto anterior">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button type="button" class="nav next" id="lbNext" aria-label="Foto siguiente">›</button>
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</dialog>
+
+<section class="section reviews" id="opiniones">
+  <h2>Lo que dicen nuestros pasajeros</h2>
+  <p class="sub">Personas que ya viajaron con Dr. VIP.</p>
+
+  <div class="rnav">
+    <button type="button" id="rPrev" aria-label="Opinión anterior">‹</button>
+    <button type="button" id="rNext" aria-label="Opinión siguiente">›</button>
+  </div>
+
+  <div class="track" id="track" tabindex="0" aria-label="Opiniones de pasajeros">
+
+    <figure class="rcard">
+      <img src="./img/rates/img1.jpeg" alt="Pasajero junto al Chrysler 300" loading="lazy">
+      <div class="rbody">
+        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>“El chofer ya estaba esperando cuando salí del aeropuerto. Viaje cómodo y puntual.”</blockquote>
+        <figcaption><b>Nombre Apellido</b>Ciudad, País</figcaption>
+      </div>
+    </figure>
+
+    <figure class="rcard">
+      <img src="./img/rates/img2.jpeg" alt="Familia frente a la SUV" loading="lazy">
+      <div class="rbody">
+        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>“Viajamos seis con todas las maletas y entramos sin problema. Muy amables con los niños.”</blockquote>
+        <figcaption><b>Nombre Apellido</b>Ciudad, País</figcaption>
+      </div>
+    </figure>
+
+    <figure class="rcard">
+      <img src="./img/rates/img3.jpeg" alt="Pasajero con la camioneta Ford F-150" loading="lazy">
+      <div class="rbody">
+        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>“Necesitaba llevar equipo pesado y la camioneta fue perfecta. Buen precio y trato serio.”</blockquote>
+        <figcaption><b>Nombre Apellido</b>Ciudad, País</figcaption>
+      </div>
+    </figure>
+
+    <figure class="rcard">
+      <img src="./img/rates/img2.jpeg" alt="Equipo de una empresa tras su viaje" loading="lazy">
+      <div class="rbody">
+        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>“Los usamos para recoger a nuestros invitados corporativos. Siempre a la hora y con buena presencia.”</blockquote>
+        <figcaption><b>Nombre Apellido</b>Empresa</figcaption>
+      </div>
+    </figure>
+
+    <figure class="rcard">
+      <img src="./img/rates/img1.jpeg" alt="Pasajeros en un evento" loading="lazy">
+      <div class="rbody">
+        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>“Contratamos transporte para una boda y todo salió perfecto. Los recomiendo.”</blockquote>
+        <figcaption><b>Nombre Apellido</b>Evento</figcaption>
+      </div>
+    </figure>
+
+  </div>
+</section>
+
+  <footer>
+    <span>Dr. VIP Tours and Airport Service</span>
+    <span>WhatsApp y llamadas: +597 8534137</span>
+    <p>Designed by <a href="https://github.com/lrondan1126" target="_blank">Luis Rojas Rondan</a></p>
+  </footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,12 +1,17 @@
 {
+  "id": "./index.html",
   "name": "Dr. VIP Tours and Airport Service",
   "short_name": "Dr. VIP",
-  "start_url": "/",
+  "description": "Traslados al aeropuerto, viajes corporativos y transporte para eventos",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
   "background_color": "#000000",
   "theme_color": "#f9b816",
   "icons": [
-    { "src": "./img/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "./img/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "./img/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }

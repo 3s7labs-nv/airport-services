@@ -159,3 +159,17 @@ dialog#lb::backdrop{background:rgba(0,0,0,.88)}
 .rnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--yellow);background:transparent;
   color:var(--yellow);font-size:22px;cursor:pointer}
 .rnav button:hover{background:var(--yellow);color:var(--black)}
+.lang{background:var(--ink);color:var(--white);border:1.5px solid var(--line);border-radius:999px;
+  padding:9px 12px;font:inherit;font-size:14px;cursor:pointer}
+.lang:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.nav{display:flex;align-items:center;gap:18px}
+.navlink{text-decoration:none;color:#d6d6d6}
+.navlink:hover{color:var(--yellow)}
+
+@media (max-width:860px){
+  .navlink{display:none}   /* en pantallas pequeñas solo quedan el idioma y el botón de llamar */
+}
+@media (max-width:480px){
+  .nav{gap:10px}
+  .lang{padding:8px 10px}
+}

@@ -210,22 +210,26 @@ img{max-width:100%}
   .rcard{flex-basis:84%}
   #lb .nav{width:42px;height:42px}
 }
-/* ===== ESPACIADO LATERAL ===== */
-.wrap{
-  padding-left:max(24px,env(safe-area-inset-left));
-  padding-right:max(24px,env(safe-area-inset-right));
-}
-@media (min-width:600px){
-  .wrap{
-    padding-left:max(36px,env(safe-area-inset-left));
-    padding-right:max(36px,env(safe-area-inset-right));
-  }
-}
-@media (min-width:960px){
-  .wrap{
-    padding-left:max(48px,env(safe-area-inset-left));
-    padding-right:max(48px,env(safe-area-inset-right));
-  }
+
+/* ===== CENTRADO Y MÁRGENES LATERALES ===== */
+:root{--gutter:24px;--maxw:1080px}
+@media (min-width:600px){:root{--gutter:36px}}
+@media (min-width:960px){:root{--gutter:48px}}
+
+html,body{overflow-x:hidden}
+
+/* Todo bloque principal queda centrado, con ancho máximo y margen a los lados */
+.wrap,
+body > header,
+body > main,
+body > section,
+body > footer{
+  width:100%;
+  max-width:var(--maxw);
+  margin-left:auto;
+  margin-right:auto;
+  padding-left:max(var(--gutter),env(safe-area-inset-left));
+  padding-right:max(var(--gutter),env(safe-area-inset-right));
 }
 
 /* Celulares pequeños (hasta 380px) */

@@ -210,6 +210,23 @@ img{max-width:100%}
   .rcard{flex-basis:84%}
   #lb .nav{width:42px;height:42px}
 }
+/* ===== ESPACIADO LATERAL ===== */
+.wrap{
+  padding-left:max(24px,env(safe-area-inset-left));
+  padding-right:max(24px,env(safe-area-inset-right));
+}
+@media (min-width:600px){
+  .wrap{
+    padding-left:max(36px,env(safe-area-inset-left));
+    padding-right:max(36px,env(safe-area-inset-right));
+  }
+}
+@media (min-width:960px){
+  .wrap{
+    padding-left:max(48px,env(safe-area-inset-left));
+    padding-right:max(48px,env(safe-area-inset-right));
+  }
+}
 
 /* Celulares pequeños (hasta 380px) */
 @media (max-width:380px){
@@ -224,3 +241,5 @@ img{max-width:100%}
   .hero{padding-top:8px}
   #lb img{max-height:68vh;max-height:68dvh}
 }
+
+.track{scroll-padding-left:4px;padding-left:4px;padding-right:4px}
